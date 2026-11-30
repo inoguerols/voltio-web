@@ -3,56 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Voltios — Aprende circuitos jugando</title>
-<meta name="description" content="Voltios 2.0: 10 mundos y 78 niveles para aprender electricidad. Laboratorio se abre tras el mundo 5. Compra única, sin suscripciones ni anuncios.">
+<title>Voltios — Aprende electricidad con puzzles de circuitos</title>
+<meta name="description" content="Aprende electricidad resolviendo puzzles de circuitos: serie, paralelo y ley de Ohm. 10 mundos, 78 niveles y reto diario. Un solo pago, sin anuncios ni suscripciones. Para iPhone y iPad.">
 <link rel="canonical" href="https://inoguerols.github.io/voltios-web/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Voltios — Aprende electricidad con puzzles de circuitos">
+<meta property="og:description" content="Serie, paralelo y ley de Ohm jugando. 10 mundos, 78 niveles y reto diario. Sin anuncios ni suscripciones.">
+<meta property="og:url" content="https://inoguerols.github.io/voltios-web/">
+<meta property="og:image" content="https://inoguerols.github.io/voltios-web/img/es-01.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="app-icon.png">
 <link rel="apple-touch-icon" href="app-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="lang-es">
-<div class="wrap">
+<div class="wrap home">
   <nav class="lang-switch" aria-label="Idioma / Language">
     <button type="button" lang="es" data-lang="es" aria-pressed="true" onclick="setLang('es')">Español</button>
     <button type="button" lang="en" data-lang="en" aria-pressed="false" onclick="setLang('en')">English</button>
   </nav>
-  <header class="hero">
-    <img class="logo" src="app-icon.png" width="84" height="84" alt="">
-    <h1>Voltios</h1>
-    <p class="tagline"><span class="es" lang="es">Construye circuitos, enciende el mundo</span><span class="en" lang="en">Build circuits, light up the world</span></p>
-    <p><a class="btn" href="https://apps.apple.com/es/app/voltios-puzzles-de-circuitos/id6779986359"><span class="es" lang="es">Ver en App Store</span><span class="en" lang="en">View on the App Store</span></a></p>
-    <p class="muted"><span class="es" lang="es">iPhone y iPad · iOS/iPadOS 17 o posterior</span><span class="en" lang="en">iPhone and iPad · iOS/iPadOS 17 or later</span></p>
+  <header class="hero hero-split">
+    <div class="hero-text">
+      <img class="logo" src="app-icon.png" width="84" height="84" alt="">
+      <h1>Voltios</h1>
+      <p class="lead"><span class="es" lang="es">Aprende electricidad resolviendo puzzles de circuitos</span><span class="en" lang="en">Learn electricity by solving circuit puzzles</span></p>
+      <p class="tagline"><span class="es" lang="es">Electricidad y ley de Ohm</span><span class="en" lang="en">Learn electricity &amp; Ohm's law</span></p>
+      <p><a class="btn" href="https://apps.apple.com/app/id6779986359"><span class="es" lang="es">Consíguelo en el App Store</span><span class="en" lang="en">Get it on the App Store</span></a></p>
+      <p class="muted"><span class="es" lang="es">iPhone y iPad · iOS/iPadOS 17 o posterior</span><span class="en" lang="en">iPhone and iPad · iOS/iPadOS 17 or later</span></p>
+    </div>
+    <div class="hero-shot"><img class="es shot" lang="es" src="img/es-01.jpg" width="600" height="1303" alt="Nivel «Iguales, no idénticas» en modo oscuro: una batería de 9 V, resistencias y dos bombillas en paralelo, con el multímetro midiendo L1."><img class="en shot" lang="en" src="img/en-01.jpg" width="600" height="1303" alt="Level “Equal, not identical” in dark mode: a 9 V battery, resistors and two bulbs in parallel, with the multimeter reading L1."></div>
   </header>
   <main id="content">
-    <section class="card">
-      <div class="es" lang="es">
-        <h2>Aprende conectando</h2>
-        <p>Arrastra cables, cierra interruptores y observa qué cambia: una bombilla se enciende, un motor gira o un fusible protege el circuito. Experimenta con serie y paralelo y explora la ley de Ohm con el multímetro.</p>
-        <h3>10 mundos, 78 niveles</h3>
-        <p>Voltios 2.0 conserva los 68 niveles originales y añade 10 en <strong>Laboratorio</strong>, que se abre al completar el mundo 5. El contenido está incluido en la compra de la app; los niveles se abren siguiendo la progresión del juego.</p>
-        <p>Explicaciones, pistas y un reto diario para practicar a tu ritmo. Disponible en español e inglés.</p>
-      </div>
-      <div class="en" lang="en">
-        <h2>Learn by connecting</h2>
-        <p>Drag wires, close switches and watch what changes: a bulb lights up, a motor spins or a fuse protects the circuit. Experiment with series and parallel circuits and explore Ohm's law with the multimeter.</p>
-        <h3>10 worlds, 78 levels</h3>
-        <p>Voltios 2.0 keeps the original 68 levels and adds 10 in <strong>Laboratory</strong>, which opens after completing World 5. All content is included in the app purchase; levels open through gameplay progression.</p>
-        <p>Explanations, hints and a daily challenge let you practise at your own pace. Available in English and Spanish.</p>
+    <section aria-labelledby="g">
+      <h2 id="g" class="center"><span class="es" lang="es">Así se juega</span><span class="en" lang="en">How it plays</span></h2>
+      <div class="gallery">
+    <figure><img class="es shot" lang="es" src="img/es-02.jpg" width="600" height="1303" alt="Nivel «Casi cien» en modo claro: ajusta resistencias en serie para que la corriente por R1 quede entre 0,084 y 0,089 A." loading="lazy"><img class="en shot" lang="en" src="img/en-02.jpg" width="600" height="1303" alt="Light-mode level with series resistors: adjust them so the current through R1 lands in the target range." loading="lazy"><figcaption><span class="es" lang="es">Ajusta el circuito hasta dar con la medida exacta.</span><span class="en" lang="en">Tune the circuit until the reading hits the target.</span></figcaption></figure>
+    <figure><img class="es shot" lang="es" src="img/es-03.jpg" width="600" height="1303" alt="Pantalla Mundos con la lista de mundos: Primeras chispas, Dale al interruptor, Peligro: cortocircuito, Mide y elige, La ley de Ohm…" loading="lazy"><img class="en shot" lang="en" src="img/en-03.jpg" width="600" height="1303" alt="Worlds screen listing First Sparks, Switch It!, Danger: Short Circuit, Measure &amp; Choose, Ohm's Law and more." loading="lazy"><figcaption><span class="es" lang="es">10 mundos para avanzar paso a paso.</span><span class="en" lang="en">10 worlds to progress step by step.</span></figcaption></figure>
+    <figure><img class="es shot" lang="es" src="img/es-04.jpg" width="600" height="1303" alt="Pantalla del mundo Laboratorio con una lista de niveles, estrellas conseguidas y niveles aún bloqueados." loading="lazy"><img class="en shot" lang="en" src="img/en-04.jpg" width="600" height="1303" alt="The Laboratory world screen with a list of levels, earned stars and levels still locked." loading="lazy"><figcaption><span class="es" lang="es">Un laboratorio con retos cada vez más finos.</span><span class="en" lang="en">A laboratory with ever trickier challenges.</span></figcaption></figure>
       </div>
     </section>
-    <section class="card">
-      <div class="es" lang="es">
-        <h2>Todo el juego, una sola compra</h2>
-        <p>Sin suscripciones ni anuncios. No necesitas crear una cuenta de Voltios. El juego funciona sin conexión; iCloud, Game Center y el envío de analítica requieren conexión.</p>
-        <p>El progreso se sincroniza mediante iCloud cuando está disponible. Game Center es opcional y mantiene los logros de la campaña original. TelemetryDeck proporciona analítica de interacción con identificadores anonimizados, sin seguimiento publicitario.</p>
-        <p><a href="privacy.html">Cómo se tratan los datos</a> · <a href="support.html">Ayuda y preguntas frecuentes</a></p>
-      </div>
-      <div class="en" lang="en">
-        <h2>One purchase, no in-app purchases</h2>
-        <p>No subscriptions or ads. No Voltios account required. Gameplay works offline; iCloud, Game Center and sending analytics require a connection.</p>
-        <p>Progress syncs through iCloud when available. Game Center is optional and retains the original campaign achievements. TelemetryDeck provides interaction analytics with anonymized identifiers, without advertising tracking.</p>
-        <p><a href="privacy.html">How data is handled</a> · <a href="support.html">Help and frequently asked questions</a></p>
-      </div>
+    <section aria-labelledby="v">
+      <h2 id="v" class="center"><span class="es" lang="es">Por qué Voltios</span><span class="en" lang="en">Why Voltios</span></h2>
+      <ul class="adv">
+      <li><h3><span class="es" lang="es">Aprende jugando</span><span class="en" lang="en">Learn by playing</span></h3><p><span class="es" lang="es">Serie, paralelo, ley de Ohm y multímetro: lo practicas con circuitos de verdad, sin teoría pesada.</span><span class="en" lang="en">Series, parallel, Ohm's law and the multimeter: you practise on real circuits, no heavy theory.</span></p></li>
+      <li><h3><span class="es" lang="es">10 mundos, 78 niveles</span><span class="en" lang="en">10 worlds, 78 levels</span></h3><p><span class="es" lang="es">Y un reto diario para volver cuando quieras. Funciona sin conexión.</span><span class="en" lang="en">Plus a daily challenge to come back to. Works offline.</span></p></li>
+      <li><h3><span class="es" lang="es">Un solo pago</span><span class="en" lang="en">One small one-time purchase</span></h3><p><span class="es" lang="es">0,99 €, sin anuncios, sin suscripciones y sin cuenta.</span><span class="en" lang="en">No ads, no subscriptions and no account.</span></p></li>
+      </ul>
+    </section>
+    <section class="card center" aria-labelledby="w">
+      <h2 id="w"><span class="es" lang="es">Para quién es</span><span class="en" lang="en">Who it's for</span></h2>
+      <p><span class="es" lang="es">Para curiosos, estudiantes, familias y docentes: cualquiera que quiera entender cómo funciona un circuito.</span><span class="en" lang="en">For the curious, students, families and teachers: anyone who wants to understand how a circuit works.</span></p>
+      <p><a class="btn" href="https://apps.apple.com/app/id6779986359"><span class="es" lang="es">Consíguelo en el App Store</span><span class="en" lang="en">Get it on the App Store</span></a></p>
+      <p class="muted"><span class="es" lang="es">Sin anuncios ni seguimiento publicitario. <a href="privacy.html">Privacidad</a></span><span class="en" lang="en">No ads, no advertising tracking. <a href="privacy.html">Privacy</a></span></p>
     </section>
   </main>
   <footer>
